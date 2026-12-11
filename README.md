@@ -46,16 +46,3 @@
 </p>
 
 <p>Also: HL7 FHIR, SATUSEHAT, ICD-10, SNOMED CT, REST, JWT, GitLab, Postman, Supabase, Apache Spark.</p>
-
-<details>
-<summary>GitHub activity</summary>
-<br>
-<p align="center">
-  <a href="https://github.com/irfans18">
-    <img src="https://github-readme-stats.vercel.app/api?username=irfans18&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&locale=en" height="150" alt="GitHub stats for irfans18: commits, pull requests, issues and stars" />
-  </a>
-  <a href="https://github.com/irfans18?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=irfans18&layout=compact&card_width=320&langs_count=5&theme=transparent&hide_border=true&locale=en" height="150" alt="Most used languages across the repositories of irfans18" />
-  </a>
-</p>
-</details>
