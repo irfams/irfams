@@ -1,6 +1,17 @@
 <h1 align="center">Irfan Shiddiq</h1>
 
-<p align="center">Full stack developer. I work with JavaScript and React on the front end, and with Python (Flask, FastAPI), Laravel, Java (Spring) and Node.js on the back end. For mobile I use Flutter.</p>
+<p align="center">Full stack developer in Yogyakarta, building healthcare systems on HL7 FHIR for Indonesia's Ministry of Health.</p>
+
+- Building the SATUSEHAT claims console with Go, React and TypeScript. About 40 hospitals use it.
+- Built the medical-record module of a clinic system (SIMPUS HOMPIMPA) that now runs in 30 community health centers, about 1,200 patient visits a day.
+- Before that, a database administrator at Bank Rakyat Indonesia, on a team that resolved 100+ production database incidents.
+- Open to remote Software Engineer and Full Stack Developer roles.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/irfams">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Irfan Shiddiq on LinkedIn" />
+  </a>
+</p>
 
 <div align="center">
   <a href="https://github.com/irfans18">
