@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" width="1280" alt="Irfan Shiddiq, full stack developer. Healthcare systems on HL7 FHIR for Indonesia's Ministry of Health." />
+  <img src="assets/banner.svg" width="1280" alt="Evan (Irfan Shiddiq), full stack developer. Healthcare systems on HL7 FHIR for Indonesia's Ministry of Health." />
 </p>
 
-<p align="center">Full stack developer in Yogyakarta, building healthcare systems on HL7 FHIR for Indonesia's Ministry of Health.</p>
+<p align="center">I'm Irfan Shiddiq, and I go by Evan. Full stack developer in Yogyakarta, building healthcare systems on HL7 FHIR for Indonesia's Ministry of Health.</p>
 
 - Building the SATUSEHAT claims console with Go, React and TypeScript. About 40 hospitals use it.
 - Built the medical-record module of a clinic system (SIMPUS HOMPIMPA) that now runs in 30 community health centers, about 1,200 patient visits a day.
@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/irfams">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Irfan Shiddiq on LinkedIn" />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Evan (Irfan Shiddiq) on LinkedIn" />
   </a>
 </p>
 
