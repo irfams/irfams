@@ -1,4 +1,6 @@
-<h1 align="center">Irfan Shiddiq</h1>
+<p align="center">
+  <img src="assets/banner.svg" width="1280" alt="Irfan Shiddiq, full stack developer. Healthcare systems on HL7 FHIR for Indonesia's Ministry of Health." />
+</p>
 
 <p align="center">Full stack developer in Yogyakarta, building healthcare systems on HL7 FHIR for Indonesia's Ministry of Health.</p>
 
